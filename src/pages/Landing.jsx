@@ -21,7 +21,7 @@ const Landing = () => {
                             and I'm a Software Engineer
                         </h1>
                         <h2 className="text-xl">
-                            I like making products that are useful for people,
+                            I like making products that help people,
                             <br />
                             Currently at{' '}
                             <a
