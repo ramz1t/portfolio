@@ -17,19 +17,22 @@ const SkillList = ({ hoveredSkills = [] }) => {
                                     skill.key
                                 )
                                 return (
-                                    <li
-                                        className="shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_25px_rgba(255,255,255,0.35)] flex items-center gap-5 border-2 border-white rounded-full py-3 px-5 w-fit hover:scale-105 hover:cursor-default transition-all duration-150 group"
-                                        style={{
-                                            opacity:
-                                                hoveredSkills.length === 0 ||
-                                                isHighlighted
-                                                    ? '1'
-                                                    : '0.1',
-                                        }}
-                                        key={key}
-                                    >
-                                        {skill.icon}
-                                        {skill.title}
+                                    <li key={key}>
+                                        <a
+                                            className="shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_25px_rgba(255,255,255,0.35)] flex items-center gap-5 border-2 border-white rounded-full py-3 px-5 w-fit hover:scale-105 cursor-pointer transition-all duration-150 group"
+                                            style={{
+                                                opacity:
+                                                    hoveredSkills.length ===
+                                                        0 || isHighlighted
+                                                        ? '1'
+                                                        : '0.1',
+                                            }}
+                                            href={skill.link}
+                                            target="_blank"
+                                        >
+                                            {skill.icon}
+                                            {skill.title}
+                                        </a>
                                     </li>
                                 )
                             })}

@@ -25,6 +25,7 @@ import {
     SiTurborepo,
     SiGithub,
     SiLinux,
+    SiGrafana,
 } from 'react-icons/si'
 import { VscMcp } from 'react-icons/vsc'
 import GithubIcon from './assets/github.svg'
@@ -34,54 +35,175 @@ import LindedInIcon from './assets/linkedin.svg'
 import Twemoji from './components/Twemoji.jsx'
 
 export const tech = {
-    python: { key: 'python', icon: <SiPython />, title: 'Python' },
-    js: { key: 'js', icon: <SiJavascript />, title: 'JavaScript' },
-    ts: { key: 'ts', icon: <SiTypescript />, title: 'TypeScript' },
-    swift: { key: 'swift', icon: <SiSwift />, title: 'Swift' },
-    react: { key: 'react', icon: <SiReact />, title: 'React' },
-    fastapi: { key: 'fastapi', icon: <SiFastapi />, title: 'FastAPI' },
+    python: {
+        key: 'python',
+        icon: <SiPython />,
+        title: 'Python',
+        link: 'https://www.python.org/',
+    },
+    js: {
+        key: 'js',
+        icon: <SiJavascript />,
+        title: 'JavaScript',
+        link: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
+    },
+    ts: {
+        key: 'ts',
+        icon: <SiTypescript />,
+        title: 'TypeScript',
+        link: 'https://www.typescriptlang.org/',
+    },
+    swift: {
+        key: 'swift',
+        icon: <SiSwift />,
+        title: 'Swift',
+        link: 'https://developer.apple.com/swift/',
+    },
+    react: {
+        key: 'react',
+        icon: <SiReact />,
+        title: 'React',
+        link: 'https://react.dev/',
+    },
+    fastapi: {
+        key: 'fastapi',
+        icon: <SiFastapi />,
+        title: 'FastAPI',
+        link: 'https://fastapi.tiangolo.com/',
+    },
     sqlalchemy: {
         key: 'sqlalchemy',
         icon: <SiPostgresql />,
         title: 'SQLAlchemy',
+        link: 'https://www.sqlalchemy.org/',
     },
     tailwind: {
         key: 'tailwind',
         icon: <SiTailwindcss />,
         title: 'Tailwind CSS',
+        link: 'https://tailwindcss.com/',
     },
-    swiftui: { key: 'swiftui', icon: <SiSwift />, title: 'SwiftUI' },
-    git: { key: 'git', icon: <SiGit />, title: 'Git' },
-    docker: { key: 'docker', icon: <SiDocker />, title: 'Docker' },
-    notion: { key: 'notion', icon: <SiNotion />, title: 'Notion' },
-    nginx: { key: 'nginx', icon: <SiNginx />, title: 'Nginx' },
+    swiftui: {
+        key: 'swiftui',
+        icon: <SiSwift />,
+        title: 'SwiftUI',
+        link: 'https://developer.apple.com/xcode/swiftui/',
+    },
+    git: {
+        key: 'git',
+        icon: <SiGit />,
+        title: 'Git',
+        link: 'https://git-scm.com/',
+    },
+    docker: {
+        key: 'docker',
+        icon: <SiDocker />,
+        title: 'Docker',
+        link: 'https://www.docker.com/',
+    },
+    notion: {
+        key: 'notion',
+        icon: <SiNotion />,
+        title: 'Notion',
+        link: 'https://www.notion.so/',
+    },
+    nginx: {
+        key: 'nginx',
+        icon: <SiNginx />,
+        title: 'Nginx',
+        link: 'https://nginx.org/',
+    },
     postgresql: {
         key: 'postgresql',
         icon: <SiPostgresql />,
         title: 'PosgreSQL',
+        link: 'https://www.postgresql.org/',
     },
-    django: { key: 'django', icon: <SiDjango />, title: 'Django' },
-    gcp: { key: 'gcp', icon: <SiGooglecloud />, title: 'GCP' },
-    kafka: { key: 'kafka', icon: <SiApachekafka />, title: 'Kafka' },
-    next: { key: 'next', icon: <SiNextdotjs />, title: 'Next' },
-    sanity: { key: 'sanity', icon: <SiSanity />, title: 'Sanity CMS' },
-    cpp: { key: 'cpp', icon: <SiCplusplus />, title: 'C++' },
-    airflow: { key: 'airflow', icon: <SiApacheairflow />, title: 'Airflow' },
-    kuber: { key: 'kuber', icon: <SiKubernetes />, title: 'k8s' },
-    mcp: { key: 'mcp', icon: <VscMcp />, title: 'MCP' },
-    turborepo: { key: 'turborepo', icon: <SiTurborepo />, title: 'Turborepo' },
+    django: {
+        key: 'django',
+        icon: <SiDjango />,
+        title: 'Django',
+        link: 'https://www.djangoproject.com/',
+    },
+    gcp: {
+        key: 'gcp',
+        icon: <SiGooglecloud />,
+        title: 'GCP',
+        link: 'https://cloud.google.com/',
+    },
+    kafka: {
+        key: 'kafka',
+        icon: <SiApachekafka />,
+        title: 'Kafka',
+        link: 'https://kafka.apache.org/',
+    },
+    next: {
+        key: 'next',
+        icon: <SiNextdotjs />,
+        title: 'Next',
+        link: 'https://nextjs.org/',
+    },
+    sanity: {
+        key: 'sanity',
+        icon: <SiSanity />,
+        title: 'Sanity CMS',
+        link: 'https://www.sanity.io/',
+    },
+    cpp: {
+        key: 'cpp',
+        icon: <SiCplusplus />,
+        title: 'C++',
+        link: 'https://isocpp.org/',
+    },
+    airflow: {
+        key: 'airflow',
+        icon: <SiApacheairflow />,
+        title: 'Airflow',
+        link: 'https://airflow.apache.org/',
+    },
+    kuber: {
+        key: 'kuber',
+        icon: <SiKubernetes />,
+        title: 'k8s',
+        link: 'https://kubernetes.io/',
+    },
+    mcp: {
+        key: 'mcp',
+        icon: <VscMcp />,
+        title: 'MCP',
+        link: 'https://modelcontextprotocol.io/',
+    },
+    turborepo: {
+        key: 'turborepo',
+        icon: <SiTurborepo />,
+        title: 'Turborepo',
+        link: 'https://turbo.build/repo',
+    },
     github_actions: {
         key: 'github_actions',
         icon: <SiGithub />,
         title: 'Github Actions',
+        link: 'https://github.com/features/actions',
     },
-    linux: { key: 'linux', icon: <SiLinux />, title: 'Linux' },
+    linux: {
+        key: 'linux',
+        icon: <SiLinux />,
+        title: 'Linux',
+        link: 'https://www.kernel.org/',
+    },
+    grafana: {
+        key: 'grafana',
+        icon: <SiGrafana />,
+        title: 'Grafana',
+        link: 'https://grafana.com/',
+    },
 }
 
 export const educationAndExperience = [
     {
         title: 'Moscow School of Programming (MSHP)',
-        date: 'Sept 2019 - May 2022',
+        from: 919,
+        to: 522,
         skills: [
             'python',
             'cpp',
@@ -94,12 +216,14 @@ export const educationAndExperience = [
     },
     {
         title: 'B.S. CS, Kristianstad University, Sweden',
-        date: 'Sept 2024 - June 2027',
+        from: 924,
+        to: 627,
         skills: ['python', 'js', 'react', 'turborepo', 'docker'],
     },
     {
         title: 'Software Engineer Intern, Ingka, Sweden',
-        date: 'Sept 2025 - May 2026',
+        from: 925,
+        to: 526,
         skills: [
             'python',
             'docker',
@@ -111,8 +235,9 @@ export const educationAndExperience = [
         ],
     },
     {
-        title: 'Junior Software Engineer, Ingka, Sweden',
-        date: 'June 2026 - Currently',
+        title: 'Software Engineer, Ingka, Sweden',
+        from: 626,
+        to: 0,
         skills: [
             'python',
             'ts',
@@ -122,7 +247,13 @@ export const educationAndExperience = [
             'kuber',
             'gcp',
             'github_actions',
+            'grafana',
         ],
+    },
+    {
+        title: 'Consultant, Geshdo, Sweden',
+        from: 626,
+        to: 0,
     },
 ]
 
@@ -156,6 +287,7 @@ export const stack = [
             tech.mcp,
             tech.turborepo,
             tech.github_actions,
+            tech.grafana,
         ],
     },
 ]
