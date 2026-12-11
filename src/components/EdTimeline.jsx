@@ -58,7 +58,11 @@ const EdTimeline = ({ onSkillsHover, onSkillsLeave }) => {
     const buttonRef = useRef()
 
     useEffect(() => {
-        isOpen && buttonRef.current.scrollIntoView(false)
+        if (!isOpen) return
+        const { bottom } = buttonRef.current.getBoundingClientRect()
+        if (bottom > window.innerHeight) {
+            buttonRef.current.scrollIntoView(false)
+        }
     }, [isOpen])
 
     return (
